@@ -7,6 +7,7 @@ It demonstrates fundamental **Object-Oriented Programming (OOP)** principles suc
 The system supports account creation, deposits, withdrawals, and balance checking using an in-memory `HashMap` to store account data.
 
 Features
+
  Create new bank accounts  
  Deposit and withdraw money securely  
  Check current balance  
